@@ -31292,6 +31292,12 @@
     githubId = 619015;
     name = "Svintsov Dmitry";
   };
+  urban-prah = {
+    name = "Urban Prah";
+    github = "urban-prah";
+    githubId = 46528628;
+    email = "him@urbanprah.xyz";
+  };
   urbas = {
     email = "matej.urbas@gmail.com";
     github = "urbas";
